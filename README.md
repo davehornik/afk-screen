@@ -41,10 +41,6 @@ After 45 seconds without input, or together with the game's own idle camera. You
 - The game hides its HUD only while its idle or cinematic camera runs. Otherwise the HUD stays and the screen moves above the minimap.
 - "This session" starts counting about half a minute after a save is loaded.
 
-## Your own fonts
-
-You can put `RAGE.TTF` and `Pricedown Bl.otf` into `bin/scripts/afk_screen/own`. They are not included, because their licences do not allow it. Restart the game afterwards.
-
 ## Uninstall
 
 Delete `plugins/AFKScreenMenu.asi`, `scripts/afk_screen.luau`, `scripts/lib/afk_screen_look.luau` and the folder `scripts/afk_screen`. The settings are in `scripts/.data/afk_screen.json`.

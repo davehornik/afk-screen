@@ -1,6 +1,6 @@
 # AFK Screen
 
-![AFK Screen](https://raw.githubusercontent.com/davehornik/afk-screen/main/images/1-this-session.jpg)
+![AFK Screen](https://raw.githubusercontent.com/davehornik/afk-screen/main/images/1-this-session.png)
 
 Leave the controller alone for a while and a neon sign lights up with what you have been doing in Leonida. Touch anything and it is gone.
 

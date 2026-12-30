@@ -4,7 +4,7 @@
   "target_build": "1.0.2.1",
   "id": "afk-screen",
   "name": "AFK Screen",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "luau",
   "vise_abi": "1.11",
   "description": "A neon idle screen with your session, the whole story and your milestones.",
@@ -22,6 +22,8 @@
     "scripts/afk_screen/fonts/title.ttf",
     "scripts/afk_screen/fonts/OFL-pacifico.txt",
     "scripts/afk_screen/fonts/OFL-sairaextracondensed.txt",
-    "scripts/afk_screen/fonts/OFL-sofiasanscondensed.txt"
+    "scripts/afk_screen/fonts/OFL-sofiasanscondensed.txt",
+    "scripts/afk_screen/fonts/own/Pricedown Bl.otf",
+    "scripts/afk_screen/fonts/own/RAGE.TTF"
   ]
 }

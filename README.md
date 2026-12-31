@@ -1,5 +1,8 @@
 # AFK Screen
 
+> [!IMPORTANT]
+> **This mod has moved to [davehornik/gtaVI-mods](https://github.com/davehornik/gtaVI-mods/tree/main/afk-screen).** New versions, downloads and issues are there. This repository is archived and gets no more updates.
+
 ![AFK Screen](https://raw.githubusercontent.com/davehornik/afk-screen/main/images/1-this-session.png)
 
 Leave the controller alone for a while and a neon sign lights up with what you have been doing in Leonida. Touch anything and it is gone.
